@@ -6,6 +6,8 @@ Welcome to the Habito wiki!
 
 [API Endpoints](https://github.com/QuentinPace/HabitTracker/blob/main/wiki/endpoints.md)
 
+[Live Site Screenshots](https://github.com/QuentinPace/HabitTracker/blob/main/wiki/screenshots.md)
+
 [Feature List](https://github.com/QuentinPace/HabitTracker/blob/main/wiki/feature-list.md)
 
 [User Stories](https://github.com/QuentinPace/HabitTracker/blob/main/wiki/user-stories.md)
